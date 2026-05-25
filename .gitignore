@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# uv / virtual environment
+.venv/
+.uv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Duplicate Excel files (CSV versions are tracked instead)
+*.xlsx
+
+# Claude Code internal memory
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

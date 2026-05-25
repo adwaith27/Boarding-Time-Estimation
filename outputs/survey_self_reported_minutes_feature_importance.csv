@@ -1,0 +1,16 @@
+feature,mae_increase_mean,mae_increase_std
+Age,0.0,0.0
+Gender,0.0,0.0
+Mobility_Status,0.0,0.0
+Groups,0.0,0.0
+Luggage,0.0,0.0
+Door_Impact,0.0,0.0
+Distance_Impact,0.0,0.0
+Crowd_Impact,0.0,0.0
+Weather,0.0,0.0
+Timings,0.0,0.0
+Announcements,0.0,0.0
+All-door boarding,0.0,0.0
+Stair-elevators,0.0,0.0
+Passenger_Speed,0.0,0.0
+Mindset,0.0,0.0

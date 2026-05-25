@@ -1,0 +1,168 @@
+Age,Gender,Mobility_Status,Groups,Luggage,Door_Impact,Distance_Impact,Crowd_Impact,Weather,Timings,Announcements,All-door boarding,Stair-elevators,Passenger_Speed,Mindset,actual,predicted,residual
+27.0,Female,No,2-3 people,Sometimes,Medium,High,High,High,Peak hours & Working days,High,High,High,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+44.0,Male,No,Alone,Sometimes,Medium,High,High,Medium,Peak hours & Working days,High,High,Medium,fast,Confused,30.0,10.000000000000002,20.0
+24.0,Male,No,Alone,Sometimes,Medium,High,High,High,Peak hours & Working days,High,High,High,Medium paced,In rush,1.5,10.000000000000002,-8.500000000000002
+24.0,Male,No,Alone,Sometimes,High,Medium,High,Medium,Peak hours & Working days,Low,High,Medium,Medium paced,Relaxed,3.5,10.000000000000002,-6.500000000000002
+23.0,Male,No,2-3 people,Sometimes,Medium,Medium,High,High,Peak hours & Working days,Low,Low,Low,Slow,Relaxed,5.0,10.000000000000002,-5.000000000000002
+35.0,Male,No,Alone,Almost always,Medium,High,High,High,Peak hours & Working days,High,High,Medium,fast,Relaxed,15.0,10.000000000000002,4.999999999999998
+23.0,Female,No,Alone,Sometimes,Low,High,High,Medium,Peak hours & Holidays,High,Medium,Medium,fast,In rush,3.0,10.000000000000002,-7.000000000000002
+25.0,Female,No,2-3 people,Never,Medium,Medium,Medium,Medium,Non-peak hours & Holidays,Medium,Medium,High,Slow,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Female,No,4-5 people,Sometimes,Medium,High,Medium,High,Non-peak hours & Working days,High,High,High,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Male,No,2-3 people,Sometimes,Medium,Medium,High,Medium,Peak hours & Working days,High,High,High,Medium paced,Relaxed,3.0,10.000000000000002,-7.000000000000002
+35.0,Male,No,Alone,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Medium,fast,Confused,5.583333333333333,10.000000000000002,-4.416666666666669
+24.0,Female,No,Alone,Sometimes,High,High,Medium,High,Peak hours & Working days,High,High,High,fast,Confused,50.0,10.000000000000002,40.0
+35.0,Male,No,Alone,Never,Low,Medium,Medium,Low,Non-peak hours & Holidays,Low,Low,Medium,Slow,Relaxed,60.0,10.000000000000002,50.0
+24.0,Female,No,2-3 people,Never,Low,Low,Medium,High,Peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,4.000000000000001,10.000000000000002,-6.000000000000001
+22.0,Female,No,2-3 people,Sometimes,Medium,High,High,High,Non-peak hours & Working days,High,Medium,High,fast,In rush,5.0,10.000000000000002,-5.000000000000002
+23.0,Female,No,Alone,Sometimes,Low,Low,Low,High,Non-peak hours & Working days,Low,Low,Low,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Sometimes,Low,Medium,Medium,Medium,Non-peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+43.0,Male,No,Alone,Sometimes,Low,High,High,Medium,Peak hours & Working days,Medium,Low,Medium,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+24.0,Male,No,Alone,Sometimes,Medium,High,Low,Medium,Non-peak hours & Working days,Low,Low,Medium,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+25.0,Female,Yes,Alone,Almost always,Low,Low,Low,Medium,Non-peak hours & Holidays,Low,Low,Medium,Slow,In rush,5.0,10.000000000000002,-5.000000000000002
+24.0,Male,No,Alone,Sometimes,Medium,High,High,High,Non-peak hours & Working days,Medium,Low,High,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+22.0,Female,No,Large,Almost always,Medium,High,High,High,Non-peak hours & Working days,High,High,High,fast,Other,2.0000000000000004,10.000000000000002,-8.000000000000002
+24.0,Female,No,2-3 people,Almost always,Medium,Medium,High,High,Peak hours & Holidays,Medium,Low,Low,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Female,No,Alone,Sometimes,Medium,Medium,High,High,Peak hours & Working days,High,High,High,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+28.0,Male,No,2-3 people,Sometimes,Low,High,High,High,Peak hours & Holidays,High,Medium,High,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Female,No,2-3 people,Sometimes,Low,Medium,Low,Medium,Peak hours & Working days,Medium,Low,Low,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+24.0,Female,No,Alone,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Working days,Low,Low,Low,Slow,Relaxed,5.0,10.000000000000002,-5.000000000000002
+26.0,Male,No,2-3 people,Sometimes,Medium,Low,High,Low,Peak hours & Working days,Low,Low,Low,Medium paced,In rush,5.0,10.000000000000002,-5.000000000000002
+26.0,Female,No,Alone,Sometimes,High,High,High,High,Non-peak hours & Working days,High,High,High,Medium paced,Other,5.0,10.000000000000002,-5.000000000000002
+25.0,Female,No,Alone,Sometimes,Medium,High,High,High,Peak hours & Working days,Medium,High,High,fast,Confused,7.0,10.000000000000002,-3.0000000000000018
+25.0,Male,No,2-3 people,Sometimes,High,High,Medium,High,Peak hours & Holidays,High,Low,Medium,Slow,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+23.0,Male,No,Alone,Almost always,Low,Medium,Medium,Medium,Peak hours & Working days,Low,Medium,Medium,Medium paced,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Sometimes,Medium,High,High,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,3.0,10.000000000000002,-7.000000000000002
+27.0,Male,No,2-3 people,Sometimes,Medium,Medium,High,High,Non-peak hours & Working days,High,Medium,High,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Male,No,2-3 people,Sometimes,Medium,Medium,Medium,High,Peak hours & Working days,High,High,High,Medium paced,In rush,3.5,10.000000000000002,-6.500000000000002
+26.0,Male,No,Alone,Almost always,Medium,High,High,High,Peak hours & Working days,Low,Low,High,fast,Confused,6.75,10.000000000000002,-3.2500000000000018
+25.0,Male,No,Alone,Almost always,Medium,High,Medium,Low,Peak hours & Holidays,Medium,Medium,Low,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+29.0,Female,No,Alone,Almost always,High,Low,High,High,Peak hours & Holidays,Medium,Low,Medium,fast,In rush,8.333333333333334,10.000000000000002,-1.6666666666666679
+24.0,Male,No,4-5 people,Sometimes,High,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,In rush,30.0,10.000000000000002,20.0
+26.0,Male,No,4-5 people,Sometimes,High,High,High,Medium,Non-peak hours & Holidays,High,Medium,High,fast,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Male,No,Alone,Almost always,High,Low,High,Medium,Peak hours & Working days,Low,Medium,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+26.0,Male,No,Alone,Almost always,High,Medium,High,High,Non-peak hours & Working days,High,High,High,Medium paced,Other,20.0,10.000000000000002,9.999999999999998
+19.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Low,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+28.0,Male,No,Alone,Sometimes,Low,Medium,Medium,High,Non-peak hours & Working days,Low,Low,Low,Slow,Other,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Male,No,2-3 people,Sometimes,High,High,High,High,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,1.5,10.000000000000002,-8.500000000000002
+19.0,Female,No,2-3 people,Sometimes,Low,Medium,Medium,Medium,Non-peak hours & Holidays,Medium,Low,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Male,No,Alone,Sometimes,High,Medium,High,High,Non-peak hours & Holidays,Medium,High,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+49.0,Male,No,Alone,Never,Medium,High,Medium,Medium,Non-peak hours & Working days,Low,Low,Low,fast,In rush,15.0,10.000000000000002,4.999999999999998
+26.0,Male,No,Alone,Sometimes,Medium,Medium,Low,Medium,Peak hours & Working days,Medium,Low,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Sometimes,Medium,Medium,High,High,Peak hours & Working days,Low,Medium,High,Medium paced,In rush,15.0,10.000000000000002,4.999999999999998
+25.0,Female,No,2-3 people,Almost always,Medium,Medium,High,High,Peak hours & Working days,Low,Medium,Low,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+29.0,Male,No,Alone,Sometimes,Medium,High,High,Medium,Peak hours & Working days,Medium,Medium,High,fast,Relaxed,0.5000000000000001,10.000000000000002,-9.500000000000002
+47.0,Male,No,2-3 people,Almost always,High,High,High,High,Non-peak hours & Holidays,Medium,High,High,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+40.0,Female,No,2-3 people,Sometimes,High,High,High,High,Non-peak hours & Holidays,Low,Low,Low,Medium paced,Other,30.0,10.000000000000002,20.0
+38.0,Female,No,2-3 people,Sometimes,High,High,High,High,Non-peak hours & Holidays,Low,Low,Low,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+48.0,Female,No,2-3 people,Almost always,Medium,High,High,Medium,Non-peak hours & Holidays,Medium,Low,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+26.0,Female,No,Alone,Almost always,Medium,Medium,Medium,High,Peak hours & Holidays,Low,Low,High,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+34.0,Male,No,Alone,Sometimes,High,Low,High,Low,Non-peak hours & Holidays,High,Medium,High,Medium paced,Other,30.0,10.000000000000002,20.0
+25.0,Male,No,Alone,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+24.0,Male,No,Alone,Almost always,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,High,High,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+20.0,Male,No,2-3 people,Sometimes,Medium,Medium,High,High,Peak hours & Working days,High,High,High,fast,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+31.0,Male,No,2-3 people,Almost always,High,Medium,High,Low,Peak hours & Holidays,Medium,High,High,Medium paced,Other,15.0,10.000000000000002,4.999999999999998
+25.0,Male,No,Large,Almost always,High,High,High,High,Non-peak hours & Working days,High,High,High,fast,Confused,2.0000000000000004,10.000000000000002,-8.000000000000002
+27.0,Male,No,2-3 people,Almost always,Medium,High,High,Medium,Non-peak hours & Holidays,Medium,High,High,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Dritte,No,Large,Never,Low,Low,Low,Low,Peak hours & Working days,Low,Low,Low,Slow,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+40.0,Female,No,2-3 people,Almost always,High,High,High,Medium,Non-peak hours & Holidays,Medium,Medium,High,Medium paced,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Female,No,2-3 people,Sometimes,Medium,Medium,High,Medium,Peak hours & Holidays,Low,High,High,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Male,No,4-5 people,Almost always,High,High,High,Medium,Non-peak hours & Holidays,High,Medium,High,fast,Confused,15.0,10.000000000000002,4.999999999999998
+30.0,Female,No,2-3 people,Almost always,High,High,High,High,Non-peak hours & Holidays,High,High,High,fast,Relaxed,20.0,10.000000000000002,9.999999999999998
+25.0,Female,No,2-3 people,Sometimes,Medium,Medium,High,Low,Peak hours & Holidays,Low,Medium,Medium,Medium paced,Confused,3.0,10.000000000000002,-7.000000000000002
+24.0,Female,No,2-3 people,Almost always,Medium,High,High,Medium,Non-peak hours & Holidays,Low,High,Medium,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+26.0,Female,No,2-3 people,Sometimes,Medium,High,High,High,Peak hours & Working days,High,Medium,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+23.0,Male,No,Alone,Sometimes,Medium,High,High,Medium,Peak hours & Working days,Medium,High,Medium,Medium paced,Relaxed,1.5,10.000000000000002,-8.500000000000002
+17.0,Female,No,4-5 people,Sometimes,High,Medium,High,Medium,Non-peak hours & Holidays,High,Low,Medium,Medium paced,Confused,30.0,10.000000000000002,20.0
+24.0,Female,No,Alone,Sometimes,Medium,Medium,High,High,Peak hours & Working days,Low,Medium,High,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+21.0,Female,No,Alone,Almost always,Low,Medium,High,High,Peak hours & Working days,Medium,Medium,High,Medium paced,Confused,30.0,10.000000000000002,20.0
+25.0,Female,No,Alone,Sometimes,Medium,Medium,High,Medium,Peak hours & Working days,Medium,High,High,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+25.0,Female,No,2-3 people,Sometimes,Low,Medium,Medium,Low,Non-peak hours & Holidays,Low,Low,High,Medium paced,Relaxed,1.8333333333333333,10.000000000000002,-8.166666666666668
+25.0,Female,No,2-3 people,Sometimes,Medium,Low,Medium,Medium,Non-peak hours & Working days,Medium,Medium,Medium,Medium paced,Other,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,4-5 people,Almost always,High,Medium,High,Medium,Non-peak hours & Holidays,High,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Female,No,Alone,Sometimes,Medium,Medium,High,Medium,Peak hours & Working days,Low,Low,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+46.0,Female,No,4-5 people,Almost always,High,Low,Medium,Medium,Non-peak hours & Holidays,Medium,High,Medium,Medium paced,Other,30.0,10.000000000000002,20.0
+41.0,Female,No,Alone,Almost always,Medium,High,High,High,Non-peak hours & Holidays,Medium,High,Medium,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+25.0,Female,No,2-3 people,Sometimes,Low,Medium,High,Medium,Non-peak hours & Holidays,Medium,Medium,High,Slow,Relaxed,13.0,10.000000000000002,2.9999999999999982
+24.0,Male,No,2-3 people,Sometimes,Medium,High,Medium,Medium,Peak hours & Holidays,Low,Low,Low,Medium paced,Confused,20.0,10.000000000000002,9.999999999999998
+24.0,Female,No,Alone,Sometimes,High,High,High,High,Non-peak hours & Working days,Medium,Medium,Medium,Medium paced,Other,15.0,10.000000000000002,4.999999999999998
+26.0,Male,No,2-3 people,Almost always,High,Low,High,High,Peak hours & Working days,High,High,High,fast,Confused,25.0,10.000000000000002,14.999999999999998
+25.0,Female,No,Alone,Sometimes,Low,High,High,High,Peak hours & Working days,Medium,Medium,High,fast,Other,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,2-3 people,Sometimes,Medium,High,High,High,Peak hours & Working days,High,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Male,No,Alone,Almost always,High,High,High,High,Peak hours & Holidays,Medium,Medium,Medium,fast,Relaxed,30.25,10.000000000000002,20.25
+25.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,Medium,Non-peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Almost always,Medium,Medium,Medium,High,Peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+44.0,Female,No,4-5 people,Almost always,High,Medium,High,Medium,Peak hours & Holidays,Low,Low,High,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+26.0,Female,No,2-3 people,Almost always,Medium,Medium,Medium,Medium,Non-peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Sometimes,Low,Medium,Low,High,Peak hours & Holidays,Low,High,Low,fast,Relaxed,30.0,10.000000000000002,20.0
+24.0,Female,No,2-3 people,Sometimes,Medium,High,High,Low,Non-peak hours & Holidays,High,Medium,Medium,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+24.0,Female,No,2-3 people,Almost always,Medium,Low,Medium,High,Peak hours & Working days,Medium,Medium,Medium,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Female,No,Alone,Almost always,High,Medium,High,High,Peak hours & Holidays,High,High,High,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Female,No,2-3 people,Sometimes,Medium,High,High,High,Peak hours & Working days,Low,Medium,High,Medium paced,In rush,3.0,10.000000000000002,-7.000000000000002
+45.0,Female,No,2-3 people,Almost always,High,High,High,High,Non-peak hours & Working days,Medium,Low,High,Slow,Other,30.0,10.000000000000002,20.0
+25.0,Male,No,Alone,Almost always,High,Medium,High,Low,Peak hours & Working days,Low,Low,High,fast,In rush,1.0000000000000002,10.000000000000002,-9.000000000000002
+22.0,Male,No,Alone,Never,Low,Medium,Low,High,Non-peak hours & Holidays,Low,Low,Low,fast,Other,1.0000000000000002,10.000000000000002,-9.000000000000002
+25.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,Medium,Non-peak hours & Holidays,Low,Low,High,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+27.0,Male,No,Alone,Sometimes,High,Medium,Medium,High,Non-peak hours & Holidays,Medium,Medium,Low,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Female,No,Alone,Sometimes,Low,Low,High,Medium,Peak hours & Working days,Low,Medium,Low,fast,Relaxed,0.1666666666666666,10.000000000000002,-9.833333333333336
+25.0,Male,No,2-3 people,Sometimes,Low,Low,High,High,Peak hours & Holidays,Medium,High,High,fast,In rush,0.25,10.000000000000002,-9.750000000000002
+24.0,Male,No,Alone,Sometimes,Medium,Medium,High,Low,Peak hours & Working days,High,High,High,fast,Relaxed,0.5000000000000001,10.000000000000002,-9.500000000000002
+26.0,Female,No,Alone,Never,Low,Low,High,Medium,Peak hours & Holidays,Low,Low,Low,Slow,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Female,No,Alone,Almost always,Medium,Medium,High,Medium,Peak hours & Holidays,Medium,High,High,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+25.0,Female,No,Alone,Almost always,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+26.0,Male,No,Alone,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Almost always,Medium,Medium,Medium,Medium,Non-peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+28.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,High,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,15.0,10.000000000000002,4.999999999999998
+27.0,Male,No,Alone,Almost always,High,Medium,High,Medium,Non-peak hours & Holidays,Medium,Medium,High,Slow,In rush,5.0,10.000000000000002,-5.000000000000002
+26.0,Male,No,Alone,Sometimes,Medium,High,Medium,High,Peak hours & Holidays,Low,Medium,Low,Medium paced,Relaxed,4.416666666666667,10.000000000000002,-5.583333333333335
+27.0,Male,No,Alone,Sometimes,High,Medium,High,Low,Peak hours & Working days,High,High,High,Medium paced,In rush,5.0,10.000000000000002,-5.000000000000002
+34.0,Male,No,Alone,Sometimes,Medium,High,High,Low,Non-peak hours & Holidays,Low,Low,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,4-5 people,Sometimes,Medium,Low,Medium,High,Non-peak hours & Holidays,Medium,Low,Medium,fast,In rush,15.0,10.000000000000002,4.999999999999998
+21.0,Male,No,2-3 people,Almost always,Low,Medium,Low,High,Non-peak hours & Holidays,Low,Low,Low,fast,Relaxed,5.0,10.000000000000002,-5.000000000000002
+27.0,Male,No,Alone,Sometimes,Medium,Medium,High,Medium,Peak hours & Holidays,High,Medium,High,Medium paced,Relaxed,3.0,10.000000000000002,-7.000000000000002
+23.0,Female,No,Alone,Sometimes,High,High,High,High,Peak hours & Holidays,High,High,High,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+25.0,Male,No,Alone,Sometimes,High,Medium,High,Medium,Peak hours & Working days,Low,High,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+27.0,Female,No,Alone,Almost always,Medium,High,High,High,Peak hours & Working days,Medium,Low,Low,fast,Relaxed,7.0,10.000000000000002,-3.0000000000000018
+26.0,Male,No,2-3 people,Never,Medium,Medium,High,High,Peak hours & Working days,High,High,High,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,2-3 people,Sometimes,High,Medium,High,High,Non-peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+24.0,Female,No,Alone,Almost always,Low,High,High,High,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,50.0,10.000000000000002,40.0
+25.0,Male,No,2-3 people,Almost always,Medium,High,High,High,Peak hours & Holidays,Low,Medium,Medium,Medium paced,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Female,No,2-3 people,Sometimes,Medium,Medium,High,High,Non-peak hours & Holidays,Low,Low,Medium,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+27.0,Male,No,Alone,Sometimes,Low,Medium,Medium,High,Non-peak hours & Holidays,Low,Low,Low,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+24.0,Female,No,Alone,Sometimes,Medium,High,High,Low,Peak hours & Working days,Medium,Medium,Low,fast,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Female,No,2-3 people,Almost always,Low,Medium,High,Medium,Non-peak hours & Holidays,High,Medium,High,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+24.0,Male,No,Alone,Sometimes,Medium,Medium,Medium,Medium,Non-peak hours & Working days,Medium,Low,High,Medium paced,Relaxed,1.0000000000000002,10.000000000000002,-9.000000000000002
+25.0,Male,No,Alone,Almost always,High,Medium,High,High,Peak hours & Working days,Low,High,Low,Slow,Relaxed,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,2-3 people,Sometimes,Medium,High,High,Medium,Peak hours & Holidays,High,Medium,Low,fast,Confused,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,Alone,Almost always,Medium,High,High,High,Peak hours & Working days,Low,Low,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Almost always,High,High,High,Medium,Non-peak hours & Working days,Medium,Medium,Low,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+25.0,Male,No,Alone,Sometimes,Low,High,High,High,Peak hours & Working days,Low,Low,Medium,fast,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+16.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,High,Non-peak hours & Holidays,Low,Medium,Low,Medium paced,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+18.0,Male,No,2-3 people,Sometimes,Medium,Medium,High,High,Peak hours & Holidays,Medium,Medium,Medium,Medium paced,Confused,60.0,10.000000000000002,50.0
+25.0,Male,No,Alone,Sometimes,Low,High,Medium,High,Peak hours & Holidays,Low,Medium,Medium,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+25.0,Female,No,Alone,Sometimes,High,Low,High,High,Peak hours & Working days,High,High,High,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+22.0,Male,No,Alone,Sometimes,Medium,High,High,High,Non-peak hours & Holidays,High,High,High,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+31.0,Gay,Yes,2-3 people,Sometimes,High,High,High,Medium,Peak hours & Holidays,Medium,Medium,Medium,Medium paced,Other,15.0,10.000000000000002,4.999999999999998
+27.0,Male,No,Alone,Almost always,Medium,Low,High,High,Peak hours & Holidays,Low,High,High,Medium paced,In rush,15.0,10.000000000000002,4.999999999999998
+47.0,Female,No,Alone,Sometimes,Medium,Medium,High,Medium,Peak hours & Working days,Low,Low,Low,fast,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+27.0,Female,No,Alone,Never,High,High,High,High,Non-peak hours & Working days,Medium,High,Medium,fast,Relaxed,3.0,10.000000000000002,-7.000000000000002
+16.0,Female,No,Alone,Sometimes,High,Medium,Medium,High,Non-peak hours & Working days,Medium,Medium,Medium,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+16.0,Male,No,2-3 people,Never,Medium,Low,Low,Low,Non-peak hours & Holidays,Low,Low,Medium,Slow,Confused,5.0,10.000000000000002,-5.000000000000002
+32.0,Female,No,2-3 people,Almost always,Medium,Medium,Medium,Medium,Peak hours & Holidays,Low,Low,Low,Medium paced,Confused,15.0,10.000000000000002,4.999999999999998
+22.0,Male,No,2-3 people,Sometimes,High,High,High,High,Peak hours & Working days,High,High,High,fast,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+27.0,Male,No,Alone,Almost always,Medium,High,High,Medium,Non-peak hours & Holidays,Medium,Medium,Low,Medium paced,Relaxed,6.0,10.000000000000002,-4.000000000000002
+25.0,Male,No,Alone,Almost always,Medium,High,Medium,High,Non-peak hours & Holidays,Low,High,Low,Medium paced,Relaxed,2.0000000000000004,10.000000000000002,-8.000000000000002
+25.0,Male,No,2-3 people,Almost always,Low,Medium,Medium,Medium,Peak hours & Holidays,Medium,Medium,High,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+22.0,Gay,No,2-3 people,Sometimes,Medium,High,High,Medium,Peak hours & Holidays,High,Low,High,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+26.0,Gay,No,Alone,Almost always,Low,High,High,Low,Non-peak hours & Holidays,High,High,High,fast,In rush,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,4-5 people,Sometimes,High,High,High,High,Non-peak hours & Working days,High,High,High,fast,Other,3.0,10.000000000000002,-7.000000000000002
+26.0,Female,No,2-3 people,Sometimes,Medium,Medium,Medium,Medium,Peak hours & Holidays,Medium,Medium,Medium,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+32.0,Female,No,2-3 people,Sometimes,Low,High,High,Medium,Non-peak hours & Working days,High,High,Medium,fast,In rush,10.0,10.000000000000002,-1.7763568394002505e-15
+23.0,Male,No,Alone,Sometimes,Medium,High,High,Low,Non-peak hours & Holidays,Low,Low,Low,fast,Relaxed,1.1666666666666667,10.000000000000002,-8.833333333333336
+24.0,Female,Yes,2-3 people,Sometimes,Low,Medium,High,Medium,Non-peak hours & Holidays,Low,Medium,High,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+24.0,Female,No,2-3 people,Sometimes,Medium,High,High,Medium,Peak hours & Holidays,Low,Medium,Medium,Medium paced,Relaxed,20.0,10.000000000000002,9.999999999999998
+43.0,Female,No,4-5 people,Almost always,High,Medium,High,Medium,Non-peak hours & Holidays,High,Medium,Medium,Medium paced,Confused,10.0,10.000000000000002,-1.7763568394002505e-15
+16.0,Female,No,2-3 people,Almost always,High,High,Medium,Medium,Peak hours & Holidays,Low,Low,Low,Medium paced,In rush,20.0,10.000000000000002,9.999999999999998
+24.0,Female,No,Alone,Sometimes,Medium,High,Medium,Medium,Peak hours & Working days,Medium,Medium,High,Medium paced,Relaxed,10.0,10.000000000000002,-1.7763568394002505e-15
+26.0,Female,No,Alone,Sometimes,High,Medium,High,High,Peak hours & Working days,Low,Medium,Low,fast,Relaxed,30.0,10.000000000000002,20.0
+24.0,Female,No,4-5 people,Sometimes,Low,Medium,High,Medium,Peak hours & Working days,Medium,Medium,Medium,Medium paced,Relaxed,5.0,10.000000000000002,-5.000000000000002
+25.0,Male,No,Alone,Sometimes,Low,High,High,Medium,Peak hours & Working days,Low,High,Medium,Medium paced,In rush,5.0,10.000000000000002,-5.000000000000002
